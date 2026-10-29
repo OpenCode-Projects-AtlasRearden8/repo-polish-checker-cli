@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+.env
+.env.*
+!.env.example
+!tests/fixtures/bad_project/.env
+!.env.example
+.DS_Store
+node_modules/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
